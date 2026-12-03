@@ -43,6 +43,71 @@
   --muted-foreground: #656561;
   --border: #e4e4e1;
   --destructive: #b91c1c;
+
+  /* Nuvio / LintasCare design tokens */
+  --color-primary: #1f2937;
+  --color-primary-top: #36455a;
+  --color-on-primary: #ffffff;
+  --color-secondary: #4b5563;
+  --color-canvas: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f8f8f8;
+  --color-frame: #f6f6f6;
+  --color-stripe: #eeeeef;
+  --color-text: #1f2937;
+  --color-text-muted: #6b7280;
+  --color-border: #e1e4ea;
+  --color-divider: #eeeeef;
+  --color-focus-ring: #4268ff;
+  --color-positive: #188336;
+  --color-warning: #ff862f;
+  --color-warning-text: #b45309;
+  --color-danger: #ff3546;
+  --color-danger-text: #e0172b;
+  --color-caution: #f2bd50;
+  --color-info: #4268ff;
+  --color-violet: #8b5cf6;
+  --color-cyan: #009cbc;
+  --color-chart-bar: #e7e7e7;
+  --color-chart-base: #f0f0f0;
+  --color-overlay: rgba(31, 41, 55, 0.3);
+  --font-display: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --text-label-sm: 12px;
+  --text-label-md: 13px;
+  --text-body-sm: 13px;
+  --text-body-md: 14px;
+  --text-body-lg: 16px;
+  --text-heading-sm: 18px;
+  --text-heading-md: 24px;
+  --text-heading-lg: 32px;
+  --leading-normal: 1.5;
+  --tracking-heading: -0.8px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --radius-control: 8px;
+  --radius-inner: 9px;
+  --radius-card: 12px;
+  --radius-pill: 9999px;
+  --size-sidebar: 250px;
+  --shadow-float: 0 10px 30px rgba(31, 41, 55, 0.12);
+  --shadow-raised: 0 3px 8px rgba(31, 41, 55, 0.04);
+  --surface-frame: repeating-linear-gradient(120deg, transparent 0 8px, var(--color-stripe) 8px 9px), var(--color-frame);
+  --surface-ink: linear-gradient(var(--color-primary-top), var(--color-primary));
+  --duration-fast: 120ms;
+  --duration-normal: 180ms;
+  --duration-panel: 240ms;
+  --duration-data: 320ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
 }
 
 .dark {
@@ -57,6 +122,32 @@
   --muted-foreground: #b0b0aa;
   --border: #3b3b37;
   --destructive: #ff8a8a;
+
+  --color-primary: #f3f4f6;
+  --color-primary-top: #e5e7eb;
+  --color-on-primary: #111827;
+  --color-secondary: #9ca3af;
+  --color-canvas: #111315;
+  --color-surface: #181b1f;
+  --color-surface-muted: #1f2329;
+  --color-frame: #16191d;
+  --color-stripe: #23272e;
+  --color-text: #f3f4f6;
+  --color-text-muted: #9ca3af;
+  --color-border: #2a2f37;
+  --color-divider: #23272e;
+  --color-overlay: rgba(0, 0, 0, 0.55);
+  --color-chart-bar: #2d333d;
+  --color-chart-base: #232830;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-normal: 0ms;
+    --duration-panel: 0ms;
+    --duration-data: 0ms;
+  }
 }
 
 @layer base {

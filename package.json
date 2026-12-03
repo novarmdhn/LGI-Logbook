@@ -10,6 +10,7 @@
     "setup": "node scripts/setup.mjs",
     "predev": "node scripts/prepare.mjs",
     "dev": "next dev",
+    "dev:frontend": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
